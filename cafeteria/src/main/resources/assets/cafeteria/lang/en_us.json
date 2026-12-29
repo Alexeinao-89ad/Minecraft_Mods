@@ -1,0 +1,19 @@
+{
+  "item.cafeteria.semilla_cafe": "Coffee Seeds",
+  "item.cafeteria.cereza_cafe": "Coffee Cherry",
+  "item.cafeteria.grano_tostado": "Roasted Coffee Beans",
+  "item.cafeteria.cafe_molido": "Ground Coffee",
+  "item.cafeteria.molinillo": "Coffee Grinder",
+  "item.cafeteria.cafetera": "Moka Pot",
+  "item.cafeteria.espumador": "Milk Frother",
+  "item.cafeteria.tacita": "Espresso Cup",
+  "item.cafeteria.taza": "Mug",
+  "item.cafeteria.taza_capuchino": "Cappuccino Cup",
+  "item.cafeteria.vaso": "Tall Glass",
+  "item.cafeteria.espresso": "Espresso",
+  "item.cafeteria.cafe_con_leche": "Coffee with Milk",
+  "item.cafeteria.capuchino": "Cappuccino",
+  "item.cafeteria.cafe_helado": "Iced Coffee",
+  "block.cafeteria.cafeto": "Coffee Plant",
+  "itemGroup.cafeteria": "Coffee Shop"
+}

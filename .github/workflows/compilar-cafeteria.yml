@@ -1,0 +1,40 @@
+name: Compilar Cafeteria
+
+on:
+  push:
+    branches: [main]
+    paths: ['cafeteria/**', '.github/workflows/compilar-cafeteria.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cafeteria
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.8'
+      - run: gradle build --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cafeteria-jar
+          path: cafeteria/build/libs/*.jar
+      - name: Publicar el .jar en Releases
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "cafeteria-build-${{ github.run_number }}" build/libs/*.jar \
+            --target "${{ github.sha }}" \
+            --title "Cafeteria (compilacion ${{ github.run_number }})" \
+            --notes "Minecraft 1.20.1 con Forge. Copia el .jar en tu carpeta mods."

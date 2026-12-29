@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "cafeteria:cafetera"
+    },
+    {
+      "item": "cafeteria:cafe_molido"
+    },
+    {
+      "item": "cafeteria:espumador"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "cafeteria:taza_capuchino"
+    }
+  ],
+  "result": {
+    "item": "cafeteria:capuchino",
+    "count": 1
+  }
+}

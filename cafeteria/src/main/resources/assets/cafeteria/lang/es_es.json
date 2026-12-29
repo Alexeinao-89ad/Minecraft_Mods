@@ -1,0 +1,19 @@
+{
+  "item.cafeteria.semilla_cafe": "Semilla de café",
+  "item.cafeteria.cereza_cafe": "Cereza de café",
+  "item.cafeteria.grano_tostado": "Grano de café tostado",
+  "item.cafeteria.cafe_molido": "Café molido",
+  "item.cafeteria.molinillo": "Molinillo de café",
+  "item.cafeteria.cafetera": "Cafetera italiana",
+  "item.cafeteria.espumador": "Espumador de leche",
+  "item.cafeteria.tacita": "Tacita de espresso",
+  "item.cafeteria.taza": "Taza",
+  "item.cafeteria.taza_capuchino": "Taza de capuchino",
+  "item.cafeteria.vaso": "Vaso alto",
+  "item.cafeteria.espresso": "Espresso",
+  "item.cafeteria.cafe_con_leche": "Café con leche",
+  "item.cafeteria.capuchino": "Capuchino",
+  "item.cafeteria.cafe_helado": "Café helado",
+  "block.cafeteria.cafeto": "Cafeto",
+  "itemGroup.cafeteria": "Cafetería"
+}

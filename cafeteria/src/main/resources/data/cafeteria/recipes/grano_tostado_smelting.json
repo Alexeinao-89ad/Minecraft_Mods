@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "cafeteria:cereza_cafe"
+  },
+  "result": "cafeteria:grano_tostado",
+  "experience": 0.2,
+  "cookingtime": 200
+}

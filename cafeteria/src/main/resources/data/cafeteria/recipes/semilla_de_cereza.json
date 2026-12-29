@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "cafeteria:cereza_cafe"
+    }
+  ],
+  "result": {
+    "item": "cafeteria:semilla_cafe",
+    "count": 1
+  }
+}

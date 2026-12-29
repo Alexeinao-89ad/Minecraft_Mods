@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "item": "cafeteria:cereza_cafe"
+  },
+  "result": "cafeteria:grano_tostado",
+  "experience": 0.2,
+  "cookingtime": 600
+}

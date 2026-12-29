@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "cafeteria:cafetera"
+    },
+    {
+      "item": "cafeteria:cafe_molido"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "cafeteria:vaso"
+    }
+  ],
+  "result": {
+    "item": "cafeteria:cafe_helado",
+    "count": 1
+  }
+}
