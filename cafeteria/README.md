@@ -20,7 +20,20 @@ Tacita (x2)         Taza (x2)           Taza capuchino (x2)   Vaso (x3)
  . A .               A A A               L L L                 V . V
  A = bola de arcilla                     L = ladrillo          V = cristal
 
-BEBIDAS
+MAQUINA DE CAFE
+Receta:  H H H       H = lingote de hierro
+         H R H       R = polvo de redstone
+         T T T       T = tablones
+
+Haz clic derecho, pon el envase y los ingredientes y pulsa "Preparar" (5 segundos).
+
+Envase            Cafe molido +        Extra
+Tacita            cubo de agua         -
+Taza              cubo de leche        -
+Taza capuchino    cubo de leche        azucar
+Vaso              cubo de agua         bola de nieve
+
+BEBIDAS A MANO (en la mesa de trabajo)
 Espresso        cafetera + molido + cubo de agua + tacita            Velocidad II 30 s
 Cafe con leche  cafetera + molido + cubo de leche + taza             Regeneracion 10 s
 Capuchino       cafetera + molido + espumador + cubo de leche + taza de capuchino   Prisa 60 s

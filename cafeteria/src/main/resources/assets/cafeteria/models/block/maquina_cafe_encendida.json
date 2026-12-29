@@ -1,0 +1,270 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "cuerpo": "cafeteria:block/maquina_cuerpo",
+    "frente": "cafeteria:block/maquina_frente",
+    "madera": "cafeteria:block/maquina_madera",
+    "metal": "cafeteria:block/maquina_metal",
+    "taza": "cafeteria:block/maquina_taza",
+    "cafe": "cafeteria:block/maquina_cafe_liquido",
+    "particle": "cafeteria:block/maquina_cuerpo"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        2,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#madera"
+        },
+        "south": {
+          "texture": "#madera"
+        },
+        "east": {
+          "texture": "#madera"
+        },
+        "west": {
+          "texture": "#madera"
+        },
+        "up": {
+          "texture": "#madera"
+        },
+        "down": {
+          "texture": "#madera"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        2,
+        2.5
+      ],
+      "to": [
+        12,
+        2.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal"
+        },
+        "south": {
+          "texture": "#metal"
+        },
+        "east": {
+          "texture": "#metal"
+        },
+        "west": {
+          "texture": "#metal"
+        },
+        "up": {
+          "texture": "#metal"
+        },
+        "down": {
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        2,
+        8
+      ],
+      "to": [
+        14,
+        11,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cuerpo"
+        },
+        "south": {
+          "texture": "#cuerpo"
+        },
+        "east": {
+          "texture": "#cuerpo"
+        },
+        "west": {
+          "texture": "#cuerpo"
+        },
+        "up": {
+          "texture": "#cuerpo"
+        },
+        "down": {
+          "texture": "#cuerpo"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        11,
+        2
+      ],
+      "to": [
+        14,
+        15,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frente"
+        },
+        "south": {
+          "texture": "#cuerpo"
+        },
+        "east": {
+          "texture": "#cuerpo"
+        },
+        "west": {
+          "texture": "#cuerpo"
+        },
+        "up": {
+          "texture": "#cuerpo"
+        },
+        "down": {
+          "texture": "#cuerpo"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        9,
+        4
+      ],
+      "to": [
+        9.5,
+        11,
+        7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal"
+        },
+        "south": {
+          "texture": "#metal"
+        },
+        "east": {
+          "texture": "#metal"
+        },
+        "west": {
+          "texture": "#metal"
+        },
+        "up": {
+          "texture": "#metal"
+        },
+        "down": {
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        15,
+        3
+      ],
+      "to": [
+        13,
+        15.5,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal"
+        },
+        "south": {
+          "texture": "#metal"
+        },
+        "east": {
+          "texture": "#metal"
+        },
+        "west": {
+          "texture": "#metal"
+        },
+        "up": {
+          "texture": "#metal"
+        },
+        "down": {
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        2.5,
+        3.5
+      ],
+      "to": [
+        10,
+        6,
+        7.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#taza"
+        },
+        "south": {
+          "texture": "#taza"
+        },
+        "east": {
+          "texture": "#taza"
+        },
+        "west": {
+          "texture": "#taza"
+        },
+        "up": {
+          "texture": "#cafe"
+        },
+        "down": {
+          "texture": "#taza"
+        }
+      }
+    },
+    {
+      "from": [
+        7.6,
+        6,
+        5.1
+      ],
+      "to": [
+        8.4,
+        9,
+        5.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cafe"
+        },
+        "south": {
+          "texture": "#cafe"
+        },
+        "east": {
+          "texture": "#cafe"
+        },
+        "west": {
+          "texture": "#cafe"
+        },
+        "up": {
+          "texture": "#cafe"
+        },
+        "down": {
+          "texture": "#cafe"
+        }
+      }
+    }
+  ]
+}

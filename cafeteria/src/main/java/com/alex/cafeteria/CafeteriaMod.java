@@ -6,13 +6,18 @@ import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.inventory.MenuType;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemNameBlockItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraftforge.common.extensions.IForgeMenuType;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -30,6 +35,23 @@ public class CafeteriaMod {
             DeferredRegister.create(ForgeRegistries.ITEMS, MODID);
     public static final DeferredRegister<CreativeModeTab> TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
+
+    public static final DeferredRegister<BlockEntityType<?>> ENTIDADES =
+            DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, MODID);
+    public static final DeferredRegister<MenuType<?>> MENUS =
+            DeferredRegister.create(ForgeRegistries.MENU_TYPES, MODID);
+
+    // Maquina de cafe
+    public static final RegistryObject<Block> MAQUINA = BLOCKS.register("maquina_cafe",
+            () -> new MaquinaCafeBlock(BlockBehaviour.Properties.of()
+                    .strength(2.0f).sound(SoundType.METAL).noOcclusion()));
+    public static final RegistryObject<Item> MAQUINA_ITEM = ITEMS.register("maquina_cafe",
+            () -> new BlockItem(MAQUINA.get(), new Item.Properties()));
+    public static final RegistryObject<BlockEntityType<MaquinaCafeBlockEntity>> MAQUINA_BE =
+            ENTIDADES.register("maquina_cafe", () -> BlockEntityType.Builder
+                    .of(MaquinaCafeBlockEntity::new, MAQUINA.get()).build(null));
+    public static final RegistryObject<MenuType<MaquinaCafeMenu>> MENU =
+            MENUS.register("maquina_cafe", () -> IForgeMenuType.create(MaquinaCafeMenu::new));
 
     // Planta
     public static final RegistryObject<Block> CAFETO = BLOCKS.register("cafeto",
@@ -76,6 +98,8 @@ public class CafeteriaMod {
         BLOCKS.register(bus);
         ITEMS.register(bus);
         TABS.register(bus);
+        ENTIDADES.register(bus);
+        MENUS.register(bus);
     }
 
     private static RegistryObject<Item> simple(String name) {

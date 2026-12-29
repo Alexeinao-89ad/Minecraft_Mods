@@ -15,5 +15,13 @@
   "item.cafeteria.capuchino": "Cappuccino",
   "item.cafeteria.cafe_helado": "Iced Coffee",
   "block.cafeteria.cafeto": "Coffee Plant",
-  "itemGroup.cafeteria": "Coffee Shop"
+  "itemGroup.cafeteria": "Coffee Shop",
+  "block.cafeteria.maquina_cafe": "Coffee Machine",
+  "container.cafeteria.maquina_cafe": "Coffee Machine",
+  "gui.cafeteria.preparar": "Brew",
+  "gui.cafeteria.preparando": "Brewing...",
+  "gui.cafeteria.pon_envase": "Add a cup",
+  "gui.cafeteria.salida_ocupada": "Output full",
+  "gui.cafeteria.faltan": "Items missing",
+  "gui.cafeteria.listo": "Ready!"
 }

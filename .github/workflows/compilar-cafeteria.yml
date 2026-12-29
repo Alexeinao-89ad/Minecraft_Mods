@@ -25,6 +25,19 @@ jobs:
         with:
           gradle-version: '8.8'
       - run: gradle build --no-daemon
+      - name: Probar en un servidor de Minecraft
+        timeout-minutes: 25
+        run: |
+          set -o pipefail
+          gradle runGameTestServer --no-daemon 2>&1 | tee pruebas.log
+          grep -q "required tests passed" pruebas.log
+          if grep -E "Parsing error loading recipe|Couldn't parse|Exception loading blockstate" pruebas.log | grep -i cafeteria; then exit 1; fi
+      - name: Guardar el registro de las pruebas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: registro-pruebas
+          path: cafeteria/pruebas.log
       - uses: actions/upload-artifact@v4
         with:
           name: cafeteria-jar

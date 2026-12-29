@@ -15,5 +15,13 @@
   "item.cafeteria.capuchino": "Capuchino",
   "item.cafeteria.cafe_helado": "Café helado",
   "block.cafeteria.cafeto": "Cafeto",
-  "itemGroup.cafeteria": "Cafetería"
+  "itemGroup.cafeteria": "Cafetería",
+  "block.cafeteria.maquina_cafe": "Máquina de café",
+  "container.cafeteria.maquina_cafe": "Máquina de café",
+  "gui.cafeteria.preparar": "Preparar",
+  "gui.cafeteria.preparando": "Preparando...",
+  "gui.cafeteria.pon_envase": "Pon un envase",
+  "gui.cafeteria.salida_ocupada": "Salida llena",
+  "gui.cafeteria.faltan": "Faltan cosas",
+  "gui.cafeteria.listo": "¡Listo!"
 }
