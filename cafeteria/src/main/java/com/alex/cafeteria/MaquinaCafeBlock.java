@@ -30,7 +30,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 public class MaquinaCafeBlock extends BaseEntityBlock {
     public static final DirectionProperty FACING = HorizontalDirectionalBlock.FACING;
     public static final BooleanProperty ENCENDIDA = BlockStateProperties.LIT;
-    private static final VoxelShape FORMA = Block.box(2, 0, 2, 14, 15.5, 14);
+    private static final VoxelShape FORMA = Block.box(2, 0, 2, 14, 16, 14);
 
     public MaquinaCafeBlock(Properties properties) {
         super(properties);
@@ -93,7 +93,7 @@ public class MaquinaCafeBlock extends BaseEntityBlock {
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
         if (state.getValue(ENCENDIDA) && random.nextInt(3) == 0) {
             level.addParticle(ParticleTypes.CLOUD,
-                    pos.getX() + 0.5, pos.getY() + 1.0, pos.getZ() + 0.5, 0.0, 0.02, 0.0);
+                    pos.getX() + 0.5, pos.getY() + 1.1, pos.getZ() + 0.5, 0.0, 0.02, 0.0);
         }
     }
 }

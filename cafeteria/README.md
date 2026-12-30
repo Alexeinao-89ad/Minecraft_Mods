@@ -26,6 +26,7 @@ Receta:  H H H       H = lingote de hierro
          T T T       T = tablones
 
 Haz clic derecho, pon el envase y los ingredientes y pulsa "Preparar" (5 segundos).
+Pasa el raton por la flecha para ver que falta, y por la taza grande para ver los ingredientes.
 
 Envase            Cafe molido +        Extra
 Tacita            cubo de agua         -

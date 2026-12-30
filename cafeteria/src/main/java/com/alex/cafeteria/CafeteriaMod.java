@@ -44,7 +44,8 @@ public class CafeteriaMod {
     // Maquina de cafe
     public static final RegistryObject<Block> MAQUINA = BLOCKS.register("maquina_cafe",
             () -> new MaquinaCafeBlock(BlockBehaviour.Properties.of()
-                    .strength(2.0f).sound(SoundType.METAL).noOcclusion()));
+                    .strength(2.0f).sound(SoundType.METAL).noOcclusion()
+                    .lightLevel(state -> state.getValue(MaquinaCafeBlock.ENCENDIDA) ? 10 : 5)));
     public static final RegistryObject<Item> MAQUINA_ITEM = ITEMS.register("maquina_cafe",
             () -> new BlockItem(MAQUINA.get(), new Item.Properties()));
     public static final RegistryObject<BlockEntityType<MaquinaCafeBlockEntity>> MAQUINA_BE =

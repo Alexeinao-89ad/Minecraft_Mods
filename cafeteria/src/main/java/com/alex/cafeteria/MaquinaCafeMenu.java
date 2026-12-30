@@ -13,7 +13,7 @@ import net.minecraft.world.item.ItemStack;
 
 public class MaquinaCafeMenu extends AbstractContainerMenu {
     public static final int BOTON_PREPARAR = 0;
-    private static final int[][] POSICIONES = {{64, 66}, {14, 22}, {14, 44}, {14, 66}, {144, 30}};
+    private static final int[][] POSICIONES = {{97, 55}, {30, 25}, {48, 25}, {66, 25}, {129, 55}};
 
     private final Container maquina;
     private final ContainerData datos;
@@ -40,11 +40,11 @@ public class MaquinaCafeMenu extends AbstractContainerMenu {
         }
         for (int fila = 0; fila < 3; fila++) {
             for (int col = 0; col < 9; col++) {
-                addSlot(new Slot(inventario, col + fila * 9 + 9, 8 + col * 18, 110 + fila * 18));
+                addSlot(new Slot(inventario, col + fila * 9 + 9, 8 + col * 18, 84 + fila * 18));
             }
         }
         for (int col = 0; col < 9; col++) {
-            addSlot(new Slot(inventario, col, 8 + col * 18, 168));
+            addSlot(new Slot(inventario, col, 8 + col * 18, 142));
         }
         addDataSlots(datos);
     }
