@@ -1,8 +1,8 @@
 {
   "item.cafeteria.semilla_cafe": "Coffee Seeds",
   "item.cafeteria.cereza_cafe": "Coffee Cherry",
-  "item.cafeteria.grano_tostado": "Roasted Coffee Beans",
-  "item.cafeteria.cafe_molido": "Ground Coffee",
+  "item.cafeteria.grano_tostado": "Coffee Beans (Medium Roast)",
+  "item.cafeteria.cafe_molido": "Ground Coffee (Medium Roast)",
   "item.cafeteria.molinillo": "Coffee Grinder",
   "item.cafeteria.cafetera": "Moka Pot",
   "item.cafeteria.espumador": "Milk Frother",
@@ -23,5 +23,21 @@
   "gui.cafeteria.pon_envase": "Add a cup",
   "gui.cafeteria.salida_ocupada": "Output full",
   "gui.cafeteria.faltan": "Items missing",
-  "gui.cafeteria.listo": "Ready!"
+  "gui.cafeteria.listo": "Ready!",
+  "item.cafeteria.grano_tostado_claro": "Coffee Beans (Light Roast)",
+  "item.cafeteria.grano_tostado_oscuro": "Coffee Beans (Dark Roast)",
+  "item.cafeteria.cafe_molido_claro": "Ground Coffee (Light Roast)",
+  "item.cafeteria.cafe_molido_oscuro": "Ground Coffee (Dark Roast)",
+  "item.cafeteria.cruasan": "Croissant",
+  "item.cafeteria.magdalena": "Muffin",
+  "block.cafeteria.tarta_cafe": "Coffee Cake",
+  "block.cafeteria.tostadora": "Coffee Roaster",
+  "block.cafeteria.horno_reposteria": "Pastry Oven",
+  "block.cafeteria.vitrina": "Display Case",
+  "gui.cafeteria.tueste_claro": "Light",
+  "gui.cafeteria.tueste_medio": "Medium",
+  "gui.cafeteria.tueste_oscuro": "Dark",
+  "tooltip.cafeteria.tueste_claro": "Light roast: adds Jump Boost",
+  "tooltip.cafeteria.tueste_medio": "Medium roast: normal effect",
+  "tooltip.cafeteria.tueste_oscuro": "Dark roast: effect lasts twice as long"
 }

@@ -65,6 +65,48 @@ public class CafeteriaMod {
     public static final RegistryObject<Item> GRANO = simple("grano_tostado");
     public static final RegistryObject<Item> MOLIDO = simple("cafe_molido");
 
+    public static final RegistryObject<Item> GRANO_CLARO = simple("grano_tostado_claro");
+    public static final RegistryObject<Item> GRANO_OSCURO = simple("grano_tostado_oscuro");
+    public static final RegistryObject<Item> MOLIDO_CLARO = simple("cafe_molido_claro");
+    public static final RegistryObject<Item> MOLIDO_OSCURO = simple("cafe_molido_oscuro");
+
+    // Tostadora
+    public static final RegistryObject<Block> TOSTADORA = BLOCKS.register("tostadora",
+            () -> new TostadoraBlock(aparato()));
+    public static final RegistryObject<Item> TOSTADORA_ITEM = bloque("tostadora", TOSTADORA);
+    public static final RegistryObject<BlockEntityType<TostadoraBlockEntity>> TOSTADORA_BE =
+            ENTIDADES.register("tostadora", () -> BlockEntityType.Builder
+                    .of(TostadoraBlockEntity::new, TOSTADORA.get()).build(null));
+    public static final RegistryObject<MenuType<TostadoraMenu>> MENU_TOSTADORA =
+            MENUS.register("tostadora", () -> IForgeMenuType.create(TostadoraMenu::new));
+
+    // Horno de reposteria
+    public static final RegistryObject<Block> HORNO = BLOCKS.register("horno_reposteria",
+            () -> new HornoBlock(aparato()));
+    public static final RegistryObject<Item> HORNO_ITEM = bloque("horno_reposteria", HORNO);
+    public static final RegistryObject<BlockEntityType<HornoBlockEntity>> HORNO_BE =
+            ENTIDADES.register("horno_reposteria", () -> BlockEntityType.Builder
+                    .of(HornoBlockEntity::new, HORNO.get()).build(null));
+    public static final RegistryObject<MenuType<HornoMenu>> MENU_HORNO =
+            MENUS.register("horno_reposteria", () -> IForgeMenuType.create(HornoMenu::new));
+
+    // Vitrina
+    public static final RegistryObject<Block> VITRINA = BLOCKS.register("vitrina",
+            () -> new VitrinaBlock(BlockBehaviour.Properties.of()
+                    .strength(1.5f).sound(SoundType.GLASS).noOcclusion().lightLevel(state -> 7)));
+    public static final RegistryObject<Item> VITRINA_ITEM = bloque("vitrina", VITRINA);
+    public static final RegistryObject<BlockEntityType<VitrinaBlockEntity>> VITRINA_BE =
+            ENTIDADES.register("vitrina", () -> BlockEntityType.Builder
+                    .of(VitrinaBlockEntity::new, VITRINA.get()).build(null));
+
+    // Dulces
+    public static final RegistryObject<Item> CRUASAN = dulce("cruasan", 6, 0.6f);
+    public static final RegistryObject<Item> MAGDALENA = dulce("magdalena", 4, 0.5f);
+    public static final RegistryObject<Block> TARTA = BLOCKS.register("tarta_cafe",
+            () -> new TartaCafeBlock(BlockBehaviour.Properties.copy(Blocks.CAKE)));
+    public static final RegistryObject<Item> TARTA_ITEM = ITEMS.register("tarta_cafe",
+            () -> new BlockItem(TARTA.get(), new Item.Properties().stacksTo(1)));
+
     // Utensilios: no se gastan al fabricar
     public static final RegistryObject<Item> MOLINILLO = utensilio("molinillo");
     public static final RegistryObject<Item> CAFETERA = utensilio("cafetera");
@@ -101,6 +143,21 @@ public class CafeteriaMod {
         TABS.register(bus);
         ENTIDADES.register(bus);
         MENUS.register(bus);
+    }
+
+    private static BlockBehaviour.Properties aparato() {
+        return BlockBehaviour.Properties.of()
+                .strength(2.0f).sound(SoundType.METAL).noOcclusion()
+                .lightLevel(state -> state.getValue(AparatoBlock.ENCENDIDA) ? 10 : 4);
+    }
+
+    private static RegistryObject<Item> bloque(String name, RegistryObject<Block> block) {
+        return ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
+    }
+
+    private static RegistryObject<Item> dulce(String name, int hambre, float saturacion) {
+        return ITEMS.register(name, () -> new Item(new Item.Properties().food(
+                new FoodProperties.Builder().nutrition(hambre).saturationMod(saturacion).build())));
     }
 
     private static RegistryObject<Item> simple(String name) {

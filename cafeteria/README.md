@@ -34,6 +34,32 @@ Taza              cubo de leche        -
 Taza capuchino    cubo de leche        azucar
 Vaso              cubo de agua         bola de nieve
 
+TOSTADORA
+Receta:  H R H       V = cristal, F = horno normal
+         V F V
+         H H H
+Pon cerezas de cafe y elige el tueste con los botones:
+Claro    (4 s)   la bebida ademas da salto
+Medio    (6 s)   efecto normal (es el mismo que sale del horno normal)
+Oscuro   (8 s)   el efecto dura el doble
+Muele el grano y usalo en la maquina de cafe. A mano solo sirve el tueste medio.
+
+HORNO DE REPOSTERIA
+Receta:  H R H       L = ladrillo (objeto)
+         L F L
+         L V L
+Hornea solo (10 s) cuando los ingredientes estan puestos:
+Cruasan (x2)      2 trigo + cubo de leche
+Magdalena (x3)    trigo + huevo + azucar
+Tarta de cafe     trigo + huevo + cubo de leche + cafe molido (cualquier tueste)
+La tarta se coloca y tiene 7 porciones; cada una da Prisa 10 s.
+
+VITRINA
+Receta:  V V V       V = cristal, T = tablones
+         V . V
+         T T T
+Clic con un objeto para exponerlo (caben 4), clic con la mano vacia para recogerlo.
+
 BEBIDAS A MANO (en la mesa de trabajo)
 Espresso        cafetera + molido + cubo de agua + tacita            Velocidad II 30 s
 Cafe con leche  cafetera + molido + cubo de leche + taza             Regeneracion 10 s

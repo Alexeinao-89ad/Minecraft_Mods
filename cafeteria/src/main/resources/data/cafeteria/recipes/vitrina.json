@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VVV",
+    "V V",
+    "TTT"
+  ],
+  "key": {
+    "V": {
+      "item": "minecraft:glass"
+    },
+    "T": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "result": {
+    "item": "cafeteria:vitrina"
+  }
+}

@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "cafeteria:maquina_cafe"
+    "cafeteria:maquina_cafe",
+    "cafeteria:tostadora",
+    "cafeteria:horno_reposteria",
+    "cafeteria:vitrina"
   ]
 }

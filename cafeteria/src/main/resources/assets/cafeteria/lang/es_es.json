@@ -1,8 +1,8 @@
 {
   "item.cafeteria.semilla_cafe": "Semilla de café",
   "item.cafeteria.cereza_cafe": "Cereza de café",
-  "item.cafeteria.grano_tostado": "Grano de café tostado",
-  "item.cafeteria.cafe_molido": "Café molido",
+  "item.cafeteria.grano_tostado": "Grano de café (tueste medio)",
+  "item.cafeteria.cafe_molido": "Café molido (tueste medio)",
   "item.cafeteria.molinillo": "Molinillo de café",
   "item.cafeteria.cafetera": "Cafetera italiana",
   "item.cafeteria.espumador": "Espumador de leche",
@@ -23,5 +23,21 @@
   "gui.cafeteria.pon_envase": "Pon un envase",
   "gui.cafeteria.salida_ocupada": "Salida llena",
   "gui.cafeteria.faltan": "Faltan cosas",
-  "gui.cafeteria.listo": "¡Listo!"
+  "gui.cafeteria.listo": "¡Listo!",
+  "item.cafeteria.grano_tostado_claro": "Grano de café (tueste claro)",
+  "item.cafeteria.grano_tostado_oscuro": "Grano de café (tueste oscuro)",
+  "item.cafeteria.cafe_molido_claro": "Café molido (tueste claro)",
+  "item.cafeteria.cafe_molido_oscuro": "Café molido (tueste oscuro)",
+  "item.cafeteria.cruasan": "Cruasán",
+  "item.cafeteria.magdalena": "Magdalena",
+  "block.cafeteria.tarta_cafe": "Tarta de café",
+  "block.cafeteria.tostadora": "Tostadora de café",
+  "block.cafeteria.horno_reposteria": "Horno de repostería",
+  "block.cafeteria.vitrina": "Vitrina",
+  "gui.cafeteria.tueste_claro": "Claro",
+  "gui.cafeteria.tueste_medio": "Medio",
+  "gui.cafeteria.tueste_oscuro": "Oscuro",
+  "tooltip.cafeteria.tueste_claro": "Tueste claro: añade salto",
+  "tooltip.cafeteria.tueste_medio": "Tueste medio: efecto normal",
+  "tooltip.cafeteria.tueste_oscuro": "Tueste oscuro: el efecto dura el doble"
 }

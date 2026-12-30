@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "cafeteria:molinillo"
+    },
+    {
+      "item": "cafeteria:grano_tostado_oscuro"
+    }
+  ],
+  "result": {
+    "item": "cafeteria:cafe_molido_oscuro",
+    "count": 2
+  }
+}

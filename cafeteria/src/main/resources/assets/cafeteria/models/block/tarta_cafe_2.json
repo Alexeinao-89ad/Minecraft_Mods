@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "cafeteria:block/tarta_cafe_lado",
+    "cima": "cafeteria:block/tarta_cafe_cima",
+    "lado": "cafeteria:block/tarta_cafe_lado",
+    "base": "cafeteria:block/tarta_cafe_base",
+    "dentro": "cafeteria:block/tarta_cafe_dentro"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        8,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lado"
+        },
+        "south": {
+          "texture": "#lado"
+        },
+        "east": {
+          "texture": "#lado"
+        },
+        "west": {
+          "texture": "#dentro"
+        },
+        "up": {
+          "texture": "#cima"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    }
+  ]
+}

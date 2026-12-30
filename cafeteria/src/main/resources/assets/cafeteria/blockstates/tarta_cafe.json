@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "bites=0": {
+      "model": "cafeteria:block/tarta_cafe_0"
+    },
+    "bites=1": {
+      "model": "cafeteria:block/tarta_cafe_1"
+    },
+    "bites=2": {
+      "model": "cafeteria:block/tarta_cafe_2"
+    },
+    "bites=3": {
+      "model": "cafeteria:block/tarta_cafe_3"
+    },
+    "bites=4": {
+      "model": "cafeteria:block/tarta_cafe_4"
+    },
+    "bites=5": {
+      "model": "cafeteria:block/tarta_cafe_5"
+    },
+    "bites=6": {
+      "model": "cafeteria:block/tarta_cafe_6"
+    }
+  }
+}

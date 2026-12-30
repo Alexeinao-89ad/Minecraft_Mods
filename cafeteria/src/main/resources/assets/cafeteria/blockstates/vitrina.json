@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cafeteria:block/vitrina"
+    },
+    "facing=east": {
+      "model": "cafeteria:block/vitrina",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cafeteria:block/vitrina",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cafeteria:block/vitrina",
+      "y": 270
+    }
+  }
+}

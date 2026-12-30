@@ -33,7 +33,7 @@ public record Bebida(Supplier<Item> taza, Item liquido, Item extra, Supplier<Ite
     public static boolean acepta(int hueco, ItemStack s) {
         return switch (hueco) {
             case TAZA -> paraTaza(s).isPresent();
-            case CAFE -> s.is(CafeteriaMod.MOLIDO.get());
+            case CAFE -> Tueste.deMolido(s) != null;
             case LIQUIDO -> s.is(Items.WATER_BUCKET) || s.is(Items.MILK_BUCKET);
             case EXTRA -> s.is(Items.SUGAR) || s.is(Items.SNOWBALL);
             default -> false;
@@ -42,7 +42,7 @@ public record Bebida(Supplier<Item> taza, Item liquido, Item extra, Supplier<Ite
 
     public boolean tieneIngredientes(Container c) {
         return c.getItem(TAZA).is(taza.get())
-                && c.getItem(CAFE).is(CafeteriaMod.MOLIDO.get())
+                && Tueste.deMolido(c.getItem(CAFE)) != null
                 && c.getItem(LIQUIDO).is(liquido)
                 && (extra == null || c.getItem(EXTRA).is(extra));
     }
@@ -50,7 +50,14 @@ public record Bebida(Supplier<Item> taza, Item liquido, Item extra, Supplier<Ite
     public boolean salidaLibre(Container c) {
         ItemStack salida = c.getItem(SALIDA);
         return salida.isEmpty()
-                || (salida.is(resultado.get()) && salida.getCount() < salida.getMaxStackSize());
+                || (ItemStack.isSameItemSameTags(salida, crear(c)) && salida.getCount() < salida.getMaxStackSize());
+    }
+
+    /** La bebida que saldria con el cafe que hay puesto. */
+    public ItemStack crear(Container c) {
+        ItemStack bebida = new ItemStack(resultado.get());
+        Tueste tueste = Tueste.deMolido(c.getItem(CAFE));
+        return tueste == null ? bebida : tueste.marcar(bebida);
     }
 
     /** La bebida que se puede preparar ahora mismo, si hay alguna. */

@@ -77,6 +77,7 @@ public class MaquinaCafeBlockEntity extends BaseContainerBlockEntity {
     }
 
     private void servir(Bebida bebida) {
+        ItemStack nueva = bebida.crear(this);
         objetos.get(Bebida.TAZA).shrink(1);
         objetos.get(Bebida.CAFE).shrink(1);
         objetos.set(Bebida.LIQUIDO, new ItemStack(Items.BUCKET));
@@ -85,7 +86,7 @@ public class MaquinaCafeBlockEntity extends BaseContainerBlockEntity {
         }
         ItemStack salida = objetos.get(Bebida.SALIDA);
         if (salida.isEmpty()) {
-            objetos.set(Bebida.SALIDA, new ItemStack(bebida.resultado().get()));
+            objetos.set(Bebida.SALIDA, nueva);
         } else {
             salida.grow(1);
         }
